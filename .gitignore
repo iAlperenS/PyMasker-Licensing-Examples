@@ -1,0 +1,49 @@
+# Generated PyMasker SDK files contain your App ID and public key
+PYMLicense.py
+PYMLicense.js
+PYMLicense.cs
+PYMLicense.hpp
+PYMLicense.go
+PYMLicense.rs
+pym_license.rs
+
+# Secrets and local environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# .NET / C#
+bin/
+obj/
+
+# C++ / MSVC
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.out
+
+# Go
+go/pymasker-example
+
+# Rust
+target/
+Cargo.lock
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
